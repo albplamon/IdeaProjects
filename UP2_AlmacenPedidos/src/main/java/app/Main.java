@@ -42,8 +42,18 @@ public class Main {
                 pedidoDAO pedidoDAO = new pedidoDAO();
                 envioDAO envioDAO = new envioDAO();
 
-                System.out.println("Introduce el ID del cliente:");
+                System.out.println("--DATOS DEL CLIENTE--");
+                System.out.println("-Introduce el ID del cliente:");
                 int idCliente = sc.nextInt();
+
+                System.out.println("--HISTORIAL DE PEDIDOS--");
+                if(pedidoDAO.historialPedidos(idCliente) == null){
+                    System.out.println("--No existen pedidos para este cliente");
+                }else{
+                    System.out.println(pedidoDAO.historialPedidos(idCliente));
+                }
+
+                System.out.println("--DATOS DEL NUEVO PEDIDO--");
 
                 System.out.println("Introduce el ID del producto:");
                 int idProducto = sc.nextInt();

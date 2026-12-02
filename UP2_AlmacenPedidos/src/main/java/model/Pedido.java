@@ -1,6 +1,7 @@
 package model;
 
 import java.time.LocalDateTime;
+import java.util.Date;
 
 /**
  * Representa un pedido registrado en la tabla Pedido
@@ -64,6 +65,23 @@ public class Pedido {
         this.status = status;
         this.idProducto = idProducto;
         this.cantidad = cantidad;
+    }
+
+    /**
+     * Este constructor es para el examen y sacar por terminal igual que en el ejemplo
+     *
+     * @param idPedido
+     * @param idProducto
+     * @param cantidad
+     * @param fecha
+     * @param estado
+     */
+    public Pedido(int idPedido, int idProducto, int cantidad, LocalDateTime fecha, String estado){
+        this.idPedido = idPedido;
+        this.idProducto = idProducto;
+        this.cantidad = cantidad;
+        this.fecha = fecha;
+        this.status = estado;
     }
 
     /**

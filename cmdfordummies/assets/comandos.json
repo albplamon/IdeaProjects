@@ -1,0 +1,20 @@
+[
+  {
+    "nombre": "dir",
+    "descripcion": "Muestra los archivos y carpetas de la carpeta actual.",
+    "ejemplo": "dir",
+    "salida": " Directorio de C:\\Users\\Ana\n\n02/12/2026  Documentos\n02/12/2026  Descargas"
+  },
+  {
+    "nombre": "cd",
+    "descripcion": "Cambia de carpeta.",
+    "ejemplo": "cd Documentos",
+    "salida": ""
+  },
+  {
+    "nombre": "mkdir",
+    "descripcion": "Crea una carpeta nueva.",
+    "ejemplo": "mkdir MiCarpeta",
+    "salida": ""
+  }
+]
